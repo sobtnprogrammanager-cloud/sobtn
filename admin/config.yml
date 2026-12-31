@@ -5,6 +5,76 @@ media_folder: "images/uploads"
 public_folder: "images/uploads"
 locale: "en"
 collections:
+  - name: activities
+    label: "Activities & registrations"
+    files:
+      - label: "2026 activities list"
+        name: activities
+        file: "content/activities.json"
+        fields:
+          - label: "Registration counts"
+            name: registrations
+            widget: object
+            fields:
+              - {label: "Athletes", name: athletes, widget: number, value_type: int, min: 0}
+              - {label: "Unified partners", name: unified, widget: number, value_type: int, min: 0}
+              - {label: "Coaches", name: coaches, widget: number, value_type: int, min: 0}
+              - {label: "Family members", name: family, widget: number, value_type: int, min: 0}
+              - {label: "Volunteers", name: volunteers, widget: number, value_type: int, min: 0}
+              - {label: "Schools", name: schools, widget: number, value_type: int, min: 0}
+              - {label: "Colleges", name: colleges, widget: number, value_type: int, min: 0}
+          - label: "Activities (shown in popups)"
+            name: items
+            widget: list
+            label_singular: "activity"
+            summary: "{{fields.start}} – {{fields.name}}"
+            fields:
+              - {label: "Activity name", name: name, widget: string}
+              - {label: "Level", name: level, widget: select, options: [International, National, State]}
+              - {label: "Category", name: category, widget: string, required: false}
+              - {label: "Start date (YYYY-MM-DD)", name: start, widget: string, pattern: ['^\\d{4}-\\d{2}-\\d{2}$', "Use YYYY-MM-DD, e.g. 2026-09-24"]}
+              - {label: "End date (YYYY-MM-DD, optional)", name: end, widget: string, required: false}
+              - {label: "Venue / district", name: venue, widget: string, required: false}
+              - {label: "Note (optional)", name: notes, widget: string, required: false}
+              - label: "Also show under"
+                name: groups
+                widget: select
+                multiple: true
+                required: false
+                options: [{label: "Training & coaching camps", value: training}, {label: "Events & competitions", value: events}, {label: "Health & medical camps", value: health}, {label: "MoUs", value: mou}, {label: "Family forums", value: family}, {label: "Youth activities", value: youth}]
+  - name: medals
+    label: "Medals"
+    files:
+      - label: "Medal counts"
+        name: medals
+        file: "content/medals.json"
+        fields:
+          - label: "National medals (shown on home page)"
+            name: national
+            widget: object
+            fields:
+              - {label: "Caption", name: label, widget: string}
+              - {label: "Gold", name: gold, widget: number, value_type: int, min: 0}
+              - {label: "Silver", name: silver, widget: number, value_type: int, min: 0}
+              - {label: "Bronze", name: bronze, widget: number, value_type: int, min: 0}
+          - label: "International athletes"
+            name: international
+            widget: list
+            label_singular: "athlete"
+            summary: "{{fields.name}}"
+            fields:
+              - {label: "Athlete name", name: name, widget: string}
+              - {label: "Competition", name: competition, widget: string}
+              - {label: "Venue", name: venue, widget: string}
+              - {label: "Dates", name: dates, widget: string}
+              - label: "Medals"
+                name: medals
+                widget: list
+                label_singular: "medal"
+                summary: "{{fields.type}} – {{fields.event}}"
+                fields:
+                  - {label: "Medal", name: type, widget: select, options: [{label: Gold, value: gold}, {label: Silver, value: silver}, {label: Bronze, value: bronze}]}
+                  - {label: "Event", name: event, widget: string}
   - name: events
     label: "Upcoming events"
     label_singular: "event"
@@ -20,17 +90,3 @@ collections:
       - {label: "Place", name: location, widget: string, required: false}
       - {label: "Registration link (optional)", name: link, widget: string, required: false}
       - {label: "Details", name: body, widget: markdown, required: false, buttons: [bold, italic, link]}
-  - name: posts
-    label: "Blog posts"
-    label_singular: "post"
-    folder: "content/posts"
-    create: true
-    extension: "md"
-    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
-    summary: "{{date}} · {{title}}"
-    fields:
-      - {label: "Title", name: title, widget: string}
-      - {label: "Date", name: date, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD"}
-      - {label: "Photo (optional)", name: image, widget: image, required: false}
-      - {label: "Short summary", name: summary, widget: text, required: false}
-      - {label: "Full story", name: body, widget: markdown, required: false, buttons: [bold, italic, link]}
