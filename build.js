@@ -16,7 +16,16 @@ let h=fs.readFileSync('index.html','utf8');const sw=(t,v)=>h=h.replace(new RegEx
 
 const MJ=fs.existsSync('content/medals.json')?JSON.parse(fs.readFileSync('content/medals.json','utf8')):null;let mdH=null,inH=null;
 if(MJ){const n=MJ.national||{},g=+n.gold||0,s=+n.silver||0,z=+n.bronze||0,L=esc(n.label||'National-level competitions');
-mdH=`<div class="medals rv" role="img" aria-label="Medals won at ${L}: ${g} gold, ${s} silver, ${z} bronze"><div class="disc d1"><div><strong data-n="${g}">0</strong><small>Gold</small></div></div><div class="disc d2"><div><strong data-n="${s}">0</strong><small>Silver</small></div></div><div class="disc d3"><div><strong data-n="${z}">0</strong><small>Bronze</small></div></div><p class="cap">${L} · ${g+s+z} medals</p></div>`;
+mdH=`<div class="medals rv" data-pop="medals" role="button" tabindex="0" aria-label="Medals won at ${L}: ${g} gold, ${s} silver, ${z} bronze"><div class="disc d1"><div><strong data-n="${g}">0</strong><small>Gold</small></div></div><div class="disc d2"><div><strong data-n="${s}">0</strong><small>Silver</small></div></div><div class="disc d3"><div><strong data-n="${z}">0</strong><small>Bronze</small></div></div><p class="cap">${L} · ${g+s+z} medals</p></div>`;
 const T={gold:'Gold',silver:'Silver',bronze:'Bronze'};
 inH=(MJ.international||[]).map(a=>{const ms=a.medals||[];return `<li class="ic2 rv"><h3>${esc(a.name)}</h3><div class="m">${esc(a.competition)}<br>${esc(a.venue)}${a.dates?' · '+esc(a.dates):''}</div>${ms.map(x=>`<div class="mm"><span><i class="dot ${esc(x.type)}"></i>${T[x.type]||esc(x.type)}</span><span>${esc(x.event)}</span></div>`).join('')}</li>`}).join('');}
+
+const AJ=fs.existsSync('content/activities.json')?JSON.parse(fs.readFileSync('content/activities.json','utf8')):null;
+if(AJ){const it=(AJ.items||[]).filter(x=>x&&x.name).sort((a,c)=>(a.start||'').localeCompare(c.start||''));
+const C=[['level:International','International','🌏'],['level:National','National','🇮🇳'],['level:State','State','📍'],['grp:training','Training & coaching camps','🏋️'],['grp:events','Events & competitions','🏆'],['grp:health','Health & medical camps','🩺'],['grp:mou','MoUs','🤝'],['grp:family','Family forums','👪'],['grp:youth','Youth activities','🌟']];
+const cnt=k=>{const[t,v]=k.split(':');return it.filter(x=>t==='level'?x.level===v:(x.groups||[]).includes(v)).length};
+sw('AC',C.map(([k,l,e])=>`<button type="button" class="ac rv" data-pop="${k}"><span class="e" aria-hidden="true">${e}</span><b>${cnt(k)}</b><span>${l}</span></button>`).join(''));
+const r=AJ.registrations||{},R=[['athletes','Athletes'],['unified','Unified partners'],['coaches','Coaches'],['family','Family members'],['volunteers','Volunteers'],['schools','Schools'],['colleges','Colleges']];
+sw('RG',R.map(([k,l])=>`<div class="rg"><b>${+r[k]||0}</b><span>${l}</span></div>`).join(''));
+sw('AD',JSON.stringify({items:it,labels:C.map(c=>[c[0],c[1]])}).replace(/</g,'\\u003c'));}
 sw('EV',evH);if(mdH)sw('MD',mdH);if(inH!==null)sw('IN',inH);sw('BL',blH);sw('LD',ld);fs.writeFileSync('index.html',h);console.log(`events: ${ev.length}, posts: ${ps.length}`);
