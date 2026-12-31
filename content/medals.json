@@ -1,0 +1,31 @@
+{
+  "national": {
+    "label": "National-level competitions",
+    "gold": 57,
+    "silver": 38,
+    "bronze": 33
+  },
+  "international": [
+    {
+      "name": "Subhashini",
+      "competition": "Special Olympics Asia Pacific Bocce & Bowling Competition 2024",
+      "venue": "New Delhi, India",
+      "dates": "18–23 November 2024",
+      "medals": [
+        {"type": "gold", "event": "Bocce Doubles"},
+        {"type": "silver", "event": "Bocce Mixed Team"},
+        {"type": "bronze", "event": "Bocce Singles"}
+      ]
+    },
+    {
+      "name": "Preethika D.",
+      "competition": "Special Olympics East Asia Regional Bowling Competition 2026",
+      "venue": "Hong Kong",
+      "dates": "4–9 September 2026",
+      "medals": [
+        {"type": "silver", "event": "Mixed Team"},
+        {"type": "bronze", "event": "Singles"}
+      ]
+    }
+  ]
+}

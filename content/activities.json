@@ -1,0 +1,667 @@
+{
+ "registrations": {
+  "athletes": 359,
+  "unified": 37,
+  "coaches": 50,
+  "family": 58,
+  "volunteers": 14,
+  "schools": 45,
+  "colleges": 5
+ },
+ "items": [
+  {
+   "name": "National Coaching Camp – Preparatory 1 for Cycling",
+   "level": "National",
+   "category": "Training / Coaching Camp",
+   "start": "2026-01-10",
+   "end": "2026-01-20",
+   "venue": "CDS, Gwalior, Madhya Pradesh",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "MoU signed with Bharath University",
+   "level": "State",
+   "category": "MoU",
+   "start": "2026-01-19",
+   "end": "",
+   "venue": "",
+   "notes": "",
+   "groups": [
+    "mou"
+   ]
+  },
+  {
+   "name": "National Coaching Camp – Preparatory 1 for Football",
+   "level": "National",
+   "category": "Training / Coaching Camp",
+   "start": "2026-01-22",
+   "end": "2026-01-31",
+   "venue": "CDS, Gwalior, Madhya Pradesh",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "MoU signed with Holy Cross College",
+   "level": "State",
+   "category": "MoU",
+   "start": "2026-01-27",
+   "end": "",
+   "venue": "Trichy",
+   "notes": "",
+   "groups": [
+    "mou"
+   ]
+  },
+  {
+   "name": "National Athletics Event",
+   "level": "National",
+   "category": "Sports Event",
+   "start": "2026-02-02",
+   "end": "2026-02-07",
+   "venue": "Haryana",
+   "notes": "",
+   "groups": [
+    "events"
+   ]
+  },
+  {
+   "name": "Community Coaches Training (CCT)",
+   "level": "State",
+   "category": "Community Coaches Training",
+   "start": "2026-02-28",
+   "end": "",
+   "venue": "Tenkasi and Trichy",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "NCC Preparatory 1 – Futsal",
+   "level": "National",
+   "category": "Training / Coaching Camp",
+   "start": "2026-03-01",
+   "end": "2026-03-10",
+   "venue": "",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "Community Coaches Training (CCT)",
+   "level": "State",
+   "category": "Community Coaches Training",
+   "start": "2026-03-07",
+   "end": "",
+   "venue": "Tirunelveli",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "NCC Preparatory 1 – Athletics",
+   "level": "National",
+   "category": "Training / Coaching Camp",
+   "start": "2026-03-21",
+   "end": "2026-03-30",
+   "venue": "CDS, Gwalior, Madhya Pradesh",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "World Down Syndrome Day",
+   "level": "State",
+   "category": "Awareness / Celebration",
+   "start": "2026-03-21",
+   "end": "",
+   "venue": "Trichy",
+   "notes": "",
+   "groups": [
+    "events"
+   ]
+  },
+  {
+   "name": "Sri Ramachandra Annual Sports Meet – Thrive",
+   "level": "State",
+   "category": "Sports / Annual Meet",
+   "start": "2026-03-31",
+   "end": "",
+   "venue": "Chennai South",
+   "notes": "",
+   "groups": [
+    "events"
+   ]
+  },
+  {
+   "name": "MoU signed with SRM",
+   "level": "State",
+   "category": "MoU",
+   "start": "2026-04-15",
+   "end": "",
+   "venue": "",
+   "notes": "",
+   "groups": [
+    "mou"
+   ]
+  },
+  {
+   "name": "National Championship – Bowling",
+   "level": "National",
+   "category": "Sports Championship",
+   "start": "2026-04-20",
+   "end": "2026-04-24",
+   "venue": "New Delhi",
+   "notes": "",
+   "groups": [
+    "events"
+   ]
+  },
+  {
+   "name": "NCC Preparatory 2 – Badminton",
+   "level": "National",
+   "category": "Training / Coaching Camp",
+   "start": "2026-05-01",
+   "end": "2026-05-10",
+   "venue": "Gandhinagar, Gujarat",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "NCC Preparatory 2 – Cycling",
+   "level": "National",
+   "category": "Training / Coaching Camp",
+   "start": "2026-05-01",
+   "end": "2026-05-10",
+   "venue": "CDS, Gwalior",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "NCC Preparatory 2 – Swimming",
+   "level": "National",
+   "category": "Training / Coaching Camp",
+   "start": "2026-05-01",
+   "end": "2026-05-10",
+   "venue": "CDS, Gwalior",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "NCC Preparatory 2 – Powerlifting",
+   "level": "National",
+   "category": "Training / Coaching Camp",
+   "start": "2026-05-11",
+   "end": "2026-05-20",
+   "venue": "Noida, Uttar Pradesh",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "NCC Preparatory 2 – Table Tennis",
+   "level": "National",
+   "category": "Training / Coaching Camp",
+   "start": "2026-05-21",
+   "end": "2026-05-30",
+   "venue": "Gandhinagar, Gujarat",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "NCC Preparatory 2 – Basketball",
+   "level": "National",
+   "category": "Training / Coaching Camp",
+   "start": "2026-06-01",
+   "end": "2026-06-10",
+   "venue": "Gandhinagar, Gujarat",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "NCC Preparatory 2 – Volleyball",
+   "level": "National",
+   "category": "Training / Coaching Camp",
+   "start": "2026-06-01",
+   "end": "2026-06-10",
+   "venue": "Gandhinagar, Gujarat",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "NCC Preparatory 1 – Bowling",
+   "level": "National",
+   "category": "Training / Coaching Camp",
+   "start": "2026-06-15",
+   "end": "2026-06-24",
+   "venue": "New Delhi",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "International Yoga Day",
+   "level": "National",
+   "category": "Awareness / Celebration",
+   "start": "2026-06-21",
+   "end": "",
+   "venue": "",
+   "notes": "",
+   "groups": [
+    "events"
+   ]
+  },
+  {
+   "name": "National Doctors' Day Celebration",
+   "level": "State",
+   "category": "Health Awareness",
+   "start": "2026-07-01",
+   "end": "",
+   "venue": "Salem and Chennai North",
+   "notes": "",
+   "groups": [
+    "health"
+   ]
+  },
+  {
+   "name": "NCC Preparatory 2 – Athletics",
+   "level": "National",
+   "category": "Training / Coaching Camp",
+   "start": "2026-07-11",
+   "end": "2026-07-20",
+   "venue": "Gandhinagar, Gujarat",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "Family Forum",
+   "level": "State",
+   "category": "Family Forum",
+   "start": "2026-07-12",
+   "end": "",
+   "venue": "Salem",
+   "notes": "",
+   "groups": [
+    "family"
+   ]
+  },
+  {
+   "name": "Tamil Nadu State Road Cycling Championship",
+   "level": "State",
+   "category": "Sports Championship",
+   "start": "2026-07-18",
+   "end": "",
+   "venue": "Sivagangai District",
+   "notes": "",
+   "groups": [
+    "events"
+   ]
+  },
+  {
+   "name": "NCC Preparatory 2 – Bowling",
+   "level": "National",
+   "category": "Training / Coaching Camp",
+   "start": "2026-07-21",
+   "end": "2026-07-30",
+   "venue": "",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "RMV Trophy – State-Level Paralympics Sports Tournament",
+   "level": "State",
+   "category": "Sports Tournament",
+   "start": "2026-08-20",
+   "end": "",
+   "venue": "Coimbatore",
+   "notes": "",
+   "groups": [
+    "events"
+   ]
+  },
+  {
+   "name": "NCC Preparatory 3 – Bowling",
+   "level": "National",
+   "category": "Training / Coaching Camp",
+   "start": "2026-08-25",
+   "end": "2026-09-03",
+   "venue": "",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "Medical Screening with SRM Medical College Hospital and Research Centre Team",
+   "level": "National",
+   "category": "Medical Screening",
+   "start": "2026-08-29",
+   "end": "",
+   "venue": "MPT Ground, Tondiarpet, Chennai",
+   "notes": "",
+   "groups": [
+    "health"
+   ]
+  },
+  {
+   "name": "Special Olympics East Asia Regional Bowling Competition",
+   "level": "International",
+   "category": "Sports Competition",
+   "start": "2026-09-04",
+   "end": "2026-09-09",
+   "venue": "Hong Kong",
+   "notes": "",
+   "groups": []
+  },
+  {
+   "name": "Annual General Meeting",
+   "level": "National",
+   "category": "Annual Meeting",
+   "start": "2026-09-20",
+   "end": "2026-09-23",
+   "venue": "New Delhi",
+   "notes": "",
+   "groups": [
+    "events"
+   ]
+  },
+  {
+   "name": "MoU signed with Yadhavi Foundation",
+   "level": "State",
+   "category": "MoU",
+   "start": "2026-09-24",
+   "end": "",
+   "venue": "",
+   "notes": "",
+   "groups": [
+    "mou"
+   ]
+  },
+  {
+   "name": "NCC Preparatory 2 – Football",
+   "level": "National",
+   "category": "Training / Coaching Camp",
+   "start": "2026-09-26",
+   "end": "2026-10-05",
+   "venue": "CDS, Gwalior",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "NCC Preparatory 2 – Futsal",
+   "level": "National",
+   "category": "Training / Coaching Camp",
+   "start": "2026-09-26",
+   "end": "2026-10-05",
+   "venue": "CDS, Gwalior",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "Alagappa University with SOB-TN District Event",
+   "level": "State",
+   "category": "Sports / District Event",
+   "start": "2026-10-10",
+   "end": "",
+   "venue": "Karaikudi, Sivagangai",
+   "notes": "",
+   "groups": [
+    "events"
+   ]
+  },
+  {
+   "name": "District-Level Cricket Tournament",
+   "level": "State",
+   "category": "Sports Tournament",
+   "start": "2026-10-10",
+   "end": "",
+   "venue": "Trichy",
+   "notes": "",
+   "groups": [
+    "events"
+   ]
+  },
+  {
+   "name": "National Youth Leadership Summit",
+   "level": "National",
+   "category": "Youth Development",
+   "start": "2026-10-26",
+   "end": "2026-10-28",
+   "venue": "Manav Rachna International University, Faridabad",
+   "notes": "",
+   "groups": [
+    "youth"
+   ]
+  },
+  {
+   "name": "General Screening Camp conducted by Mehta Hospital",
+   "level": "State",
+   "category": "Medical Screening",
+   "start": "2026-10-31",
+   "end": "",
+   "venue": "Chennai North",
+   "notes": "",
+   "groups": [
+    "health"
+   ]
+  },
+  {
+   "name": "State-Level Floorball Championship",
+   "level": "State",
+   "category": "Sports Championship",
+   "start": "2026-11-04",
+   "end": "",
+   "venue": "The Pupil Saveetha Eco School",
+   "notes": "Appreciation recorded for the school's support, arrangements and hospitality.",
+   "groups": [
+    "events"
+   ]
+  },
+  {
+   "name": "State Preparatory Camp",
+   "level": "State",
+   "category": "Training Camp",
+   "start": "2026-11-10",
+   "end": "2026-11-13",
+   "venue": "Virudhunagar",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "National Championship – Floorball (Men)",
+   "level": "National",
+   "category": "Sports Championship",
+   "start": "2026-11-20",
+   "end": "2026-11-24",
+   "venue": "Chandigarh",
+   "notes": "",
+   "groups": [
+    "events"
+   ]
+  },
+  {
+   "name": "Medical Camp with SRM Ramapuram",
+   "level": "State",
+   "category": "Medical Camp",
+   "start": "2026-11-25",
+   "end": "",
+   "venue": "Chennai North",
+   "notes": "",
+   "groups": [
+    "health"
+   ]
+  },
+  {
+   "name": "Medical Camp at Vishwas Special School",
+   "level": "State",
+   "category": "Medical Camp",
+   "start": "2026-11-27",
+   "end": "",
+   "venue": "Chennai District",
+   "notes": "",
+   "groups": [
+    "health"
+   ]
+  },
+  {
+   "name": "Youth Activation Session",
+   "level": "National",
+   "category": "Youth Development",
+   "start": "2026-11-27",
+   "end": "",
+   "venue": "Vela Special School premises, Viluppuram",
+   "notes": "",
+   "groups": []
+  },
+  {
+   "name": "Youth Active Session",
+   "level": "State",
+   "category": "Youth Development",
+   "start": "2026-11-27",
+   "end": "",
+   "venue": "Vela Special School premises, Viluppuram",
+   "notes": "",
+   "groups": [
+    "youth"
+   ]
+  },
+  {
+   "name": "International Day of Persons with Disabilities – Rally with DEC",
+   "level": "National",
+   "category": "Awareness / Rally",
+   "start": "2026-12-03",
+   "end": "",
+   "venue": "North Chennai",
+   "notes": "",
+   "groups": []
+  },
+  {
+   "name": "SOB-TN collaboration with DEC",
+   "level": "State",
+   "category": "Awareness / Rally",
+   "start": "2026-12-03",
+   "end": "",
+   "venue": "Chennai North",
+   "notes": "",
+   "groups": [
+    "events"
+   ]
+  },
+  {
+   "name": "Introduction and Importance of Adaptive Sports & Physical Education for Children with Special Needs",
+   "level": "State",
+   "category": "Training / Awareness",
+   "start": "2026-12-07",
+   "end": "2026-12-11",
+   "venue": "",
+   "notes": "",
+   "groups": [
+    "events"
+   ]
+  },
+  {
+   "name": "Family Forum at The Pupil Saveetha Eco School",
+   "level": "National",
+   "category": "Family Forum",
+   "start": "2026-12-09",
+   "end": "",
+   "venue": "The Pupil Saveetha Eco School",
+   "notes": "Held alongside MoU signing.",
+   "groups": [
+    "family"
+   ]
+  },
+  {
+   "name": "MoU signed with The Pupil Saveetha Eco School",
+   "level": "State",
+   "category": "MoU",
+   "start": "2026-12-09",
+   "end": "",
+   "venue": "The Pupil Saveetha Eco School",
+   "notes": "Family Forum also conducted.",
+   "groups": [
+    "mou"
+   ]
+  },
+  {
+   "name": "Orientation Programme – Follow-up with DG Vishnava",
+   "level": "National",
+   "category": "Training / Orientation",
+   "start": "2026-12-10",
+   "end": "",
+   "venue": "",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "MATP Coaches Training & Mission: Inclusion Celebration",
+   "level": "National",
+   "category": "Training / Coaching Camp",
+   "start": "2026-12-11",
+   "end": "2026-12-12",
+   "venue": "New Delhi",
+   "notes": "",
+   "groups": [
+    "training"
+   ]
+  },
+  {
+   "name": "5-a-Side Football – State-Level Adapted Sports Tournament",
+   "level": "State",
+   "category": "Sports Tournament",
+   "start": "2026-12-20",
+   "end": "",
+   "venue": "Race Course, Dr. M.G.R. Stadium, Madurai",
+   "notes": "",
+   "groups": [
+    "events"
+   ]
+  },
+  {
+   "name": "Floorball – Women",
+   "level": "National",
+   "category": "Sports Championship",
+   "start": "2026-12-24",
+   "end": "2026-12-28",
+   "venue": "",
+   "notes": "",
+   "groups": [
+    "events"
+   ]
+  }
+ ]
+}
